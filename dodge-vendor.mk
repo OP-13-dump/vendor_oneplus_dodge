@@ -1368,7 +1368,6 @@ PRODUCT_PACKAGES += \
     com.qti.chi.override \
     libGCore4Cell_32E2 \
     libSonyIMX471RmscLibrary \
-    libaacvibrator \
     libaidenoiser \
     libaidenoiserv2 \
     libaisr \
@@ -1434,7 +1433,6 @@ PRODUCT_PACKAGES += \
     libopestriping \
     liboplus_cfbt \
     libopluscameraframeboost \
-    liboplusvibratoreffect \
     libpnc \
     libproj_qmot_tracker \
     libproj_sot \
@@ -1597,7 +1595,6 @@ PRODUCT_PACKAGES += \
     libsensorbridge \
     libsharebuffer \
     libsharebuffer_impl \
-    libsivibrator \
     libssd_det \
     libstface_fd_api \
     libstfd_mobile_api \
@@ -1608,14 +1605,11 @@ PRODUCT_PACKAGES += \
     libwrapper_te \
     libyuvwrapper \
     libzlib \
-    vendor.aac.hardware.richtap.vibrator-V2-ndk \
     vendor.dolby.dvs-V1-ndk \
     vendor.oplus.hardware.camera.aon-V1-ndk_platform.odm \
     vendor.oplus.hardware.camera.aon-service-impl \
     vendor.oplus.hardware.camera_rfi-V1-service-impl \
-    vendor.oplus.hardware.oplusvibrator-V2-ndk \
     vendor.oplus.hardware.sendextcamcmd-V1-service-impl \
-    vendor.oplus.hardware.vibrator-V1-ndk \
     EuiccGoogle \
     vendor.qti.camera.aon-impl.xml \
     vendor.qti.camera.offlinecamera-impl.xml \
