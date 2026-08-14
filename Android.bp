@@ -8,6 +8,7 @@ soong_namespace {
         "hardware/qcom-caf/sm8750",
         "vendor/oneplus/sm8750-common",
         "vendor/qcom/opensource/commonsys-intf/display",
+        "device/oneplus/dodge",
     ],
 }
 
@@ -11841,6 +11842,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/libAlgoProcess.so",
             ],
             shared_libs: [
+                "libapsfixup",
                 "android.hardware.graphics.mapper@4.0",
                 "android.hardware.graphics.common-V7-ndk",
                 "android.hardware.graphics.allocator-V2-ndk",
